@@ -91,7 +91,7 @@ export const portfolioData = {
       type: 'Personal Finance Platform',
       description:
         'A multi-user finance platform for tracking transactions, setting budgets, building savings goals, scheduling recurring payments, and exploring financial reports. The React app connects to a modular Spring Boot API backed by PostgreSQL.',
-      stack: ['Java 25', 'Spring Boot 4.1.2', 'React 19', 'TypeScript 7', 'PostgreSQL 18.7', 'Docker Compose'],
+      stack: ['Java 25', 'Spring Boot 4.1.3', 'React 19', 'TypeScript 7', 'PostgreSQL 18.7', 'Docker Compose'],
       outcome: 'Combines secure money management, cash-flow analytics, budget alerts, and CSV reports in one application.',
       signals: ['RS256 JWT + rotating opaque refresh tokens', 'Argon2id · CSRF · user-level ownership', 'BigDecimal + NUMERIC(19,2) precision'],
       url: 'https://github.com/vikassampath/pennywise-personal-finance',
